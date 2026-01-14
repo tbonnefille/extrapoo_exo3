@@ -1,6 +1,7 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 const dice_1 = require("../dice");
+//hellocc
 //ÉTAPE 4 : Tester Votre Classe
 // Test 1 : Dé standard à 6 faces
 console.log("=== TEST 1 : Standard 6-sided dice ===");
